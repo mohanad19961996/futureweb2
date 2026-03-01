@@ -1,0 +1,166 @@
+export const blogPosts = [
+  {
+    slug: 'how-to-build-website-2024',
+    ar: {
+      title: 'كيف تبني موقعاً احترافياً في 2024',
+      excerpt: 'دليل شامل لبناء موقع إلكتروني احترافي من الصفر باستخدام أحدث الأدوات والتقنيات المتاحة.',
+      date: '15 يناير 2024',
+      readTime: 8,
+      category: 'أدلة',
+      content: [
+        { heading: 'لماذا تحتاج موقعاً إلكترونياً؟', text: 'في عصر التحول الرقمي، أصبح امتلاك موقع إلكتروني ضرورة وليس رفاهية. سواء كنت صاحب مشروع صغير أو شركة كبيرة، الموقع هو واجهتك الرقمية الأولى أمام العملاء المحتملين.' },
+        { heading: 'اختيار المنصة المناسبة', text: 'يعتمد اختيار المنصة على احتياجاتك ومهاراتك التقنية. منصات مثل Future-Web توفر لك كل ما تحتاجه لبناء موقع احترافي بدون أي خبرة برمجية، مع قوالب جاهزة ومحرر بصري سهل الاستخدام.' },
+        { heading: 'تصميم تجربة المستخدم', text: 'التصميم الجيد يبدأ بفهم جمهورك المستهدف. اجعل التنقل سهلاً، واستخدم ألواناً متناسقة، وتأكد من أن موقعك يعمل بشكل ممتاز على جميع الأجهزة.' },
+        { heading: 'تحسين محركات البحث', text: 'بعد بناء موقعك، تأكد من تحسينه لمحركات البحث. استخدم عناوين واضحة، وأضف وصفاً لكل صفحة، وحسّن سرعة تحميل الموقع.' },
+      ],
+    },
+    en: {
+      title: 'How to Build a Professional Website in 2024',
+      excerpt: 'A comprehensive guide to building a professional website from scratch using the latest available tools and technologies.',
+      date: 'January 15, 2024',
+      readTime: 8,
+      category: 'Guides',
+      content: [
+        { heading: 'Why Do You Need a Website?', text: 'In the age of digital transformation, having a website is a necessity, not a luxury. Whether you\'re a small business owner or a large company, your website is your first digital front for potential customers.' },
+        { heading: 'Choosing the Right Platform', text: 'Platform choice depends on your needs and technical skills. Platforms like Future-Web provide everything you need to build a professional site without any coding experience, with ready-made templates and an easy-to-use visual editor.' },
+        { heading: 'Designing User Experience', text: 'Good design starts with understanding your target audience. Make navigation easy, use consistent colors, and ensure your site works excellently on all devices.' },
+        { heading: 'Search Engine Optimization', text: 'After building your site, make sure to optimize it for search engines. Use clear titles, add descriptions to each page, and improve site loading speed.' },
+      ],
+    },
+  },
+  {
+    slug: 'ecommerce-tips-beginners',
+    ar: {
+      title: 'نصائح ذهبية لبدء متجرك الإلكتروني',
+      excerpt: 'تعلّم كيف تبدأ متجرك الإلكتروني بنجاح مع أهم النصائح والاستراتيجيات المجربة.',
+      date: '28 يناير 2024',
+      readTime: 6,
+      category: 'تجارة إلكترونية',
+      content: [
+        { heading: 'اختر المنتج المناسب', text: 'ابدأ بمنتجات تعرفها جيداً وتؤمن بجودتها. ادرس السوق والمنافسين قبل اتخاذ قرارك النهائي.' },
+        { heading: 'بناء متجرك على منصة موثوقة', text: 'اختر منصة توفر لك أدوات إدارة متكاملة وبوابات دفع آمنة وتصميمات احترافية جاهزة.' },
+        { heading: 'التسويق والوصول للعملاء', text: 'استخدم وسائل التواصل الاجتماعي والإعلانات الرقمية للوصول إلى جمهورك المستهدف وزيادة مبيعاتك.' },
+      ],
+    },
+    en: {
+      title: 'Golden Tips for Starting Your Online Store',
+      excerpt: 'Learn how to successfully start your online store with the most important proven tips and strategies.',
+      date: 'January 28, 2024',
+      readTime: 6,
+      category: 'E-commerce',
+      content: [
+        { heading: 'Choose the Right Product', text: 'Start with products you know well and believe in their quality. Study the market and competitors before making your final decision.' },
+        { heading: 'Build on a Reliable Platform', text: 'Choose a platform that provides comprehensive management tools, secure payment gateways, and professional ready-made designs.' },
+        { heading: 'Marketing and Customer Reach', text: 'Use social media and digital advertising to reach your target audience and increase your sales.' },
+      ],
+    },
+  },
+  {
+    slug: 'seo-arabic-websites',
+    ar: {
+      title: 'تحسين SEO للمواقع العربية: دليل متكامل',
+      excerpt: 'استراتيجيات فعّالة لتحسين ظهور موقعك العربي في محركات البحث وزيادة الزيارات العضوية.',
+      date: '10 فبراير 2024',
+      readTime: 10,
+      category: 'SEO',
+      content: [
+        { heading: 'فهم خوارزميات البحث', text: 'محركات البحث تطوّر خوارزمياتها باستمرار. فهم هذه التحديثات يساعدك على تحسين ترتيب موقعك والبقاء في المقدمة.' },
+        { heading: 'الكلمات المفتاحية العربية', text: 'البحث عن الكلمات المفتاحية باللغة العربية يحتاج مقاربة مختلفة. استخدم أدوات متخصصة وافهم كيف يبحث جمهورك العربي.' },
+        { heading: 'المحتوى هو الملك', text: 'اكتب محتوى عربي أصيل وقيّم يجيب على أسئلة جمهورك. المحتوى الجيد يجذب الزوار ويحسن ترتيبك.' },
+      ],
+    },
+    en: {
+      title: 'SEO for Arabic Websites: A Complete Guide',
+      excerpt: 'Effective strategies to improve your Arabic website\'s visibility in search engines and increase organic traffic.',
+      date: 'February 10, 2024',
+      readTime: 10,
+      category: 'SEO',
+      content: [
+        { heading: 'Understanding Search Algorithms', text: 'Search engines constantly evolve their algorithms. Understanding these updates helps you improve your site ranking and stay ahead.' },
+        { heading: 'Arabic Keywords', text: 'Arabic keyword research requires a different approach. Use specialized tools and understand how your Arabic audience searches.' },
+        { heading: 'Content is King', text: 'Write authentic and valuable Arabic content that answers your audience\'s questions. Good content attracts visitors and improves your ranking.' },
+      ],
+    },
+  },
+  {
+    slug: 'web-design-trends-2024',
+    ar: {
+      title: 'اتجاهات تصميم المواقع في 2024',
+      excerpt: 'اكتشف أحدث اتجاهات تصميم المواقع التي تهيمن على عالم الويب هذا العام.',
+      date: '20 فبراير 2024',
+      readTime: 7,
+      category: 'تصميم',
+      content: [
+        { heading: 'التصميم ثلاثي الأبعاد', text: 'العناصر ثلاثية الأبعاد أصبحت أكثر شيوعاً مع تحسن أداء المتصفحات. استخدمها بحكمة لإضافة عمق بصري لموقعك.' },
+        { heading: 'الألوان الجريئة والتدرجات', text: 'الألوان الجريئة والتدرجات اللونية تعود بقوة. استخدمها لجذب الانتباه وإعطاء هوية مميزة لموقعك.' },
+        { heading: 'الرسوم المتحركة الدقيقة', text: 'الرسوم المتحركة الصغيرة والتفاعلات الدقيقة تضيف حياة لموقعك وتحسن تجربة المستخدم بشكل كبير.' },
+      ],
+    },
+    en: {
+      title: 'Web Design Trends in 2024',
+      excerpt: 'Discover the latest web design trends dominating the web world this year.',
+      date: 'February 20, 2024',
+      readTime: 7,
+      category: 'Design',
+      content: [
+        { heading: '3D Design Elements', text: '3D elements are becoming more common with improved browser performance. Use them wisely to add visual depth to your site.' },
+        { heading: 'Bold Colors and Gradients', text: 'Bold colors and gradients are making a strong comeback. Use them to grab attention and give your site a distinctive identity.' },
+        { heading: 'Micro-Animations', text: 'Small animations and micro-interactions add life to your site and significantly improve user experience.' },
+      ],
+    },
+  },
+  {
+    slug: 'small-business-website-guide',
+    ar: {
+      title: 'لماذا يحتاج مشروعك الصغير إلى موقع إلكتروني',
+      excerpt: 'اكتشف كيف يمكن لموقع إلكتروني أن يحوّل مشروعك الصغير إلى علامة تجارية ناجحة.',
+      date: '5 مارس 2024',
+      readTime: 5,
+      category: 'أعمال',
+      content: [
+        { heading: 'المصداقية والثقة', text: 'الموقع الإلكتروني يعطي مشروعك مصداقية ويبني ثقة العملاء. 75% من المستهلكين يحكمون على مصداقية الشركة من خلال موقعها.' },
+        { heading: 'الوصول لعملاء جدد', text: 'موقعك يعمل 24/7 ويمكن لأي شخص في العالم الوصول إليه. هذا يعني فرص مبيعات لا محدودة.' },
+        { heading: 'تكلفة أقل من التسويق التقليدي', text: 'الموقع الإلكتروني أقل تكلفة من الإعلانات التقليدية ويوفر عائد استثمار أعلى بكثير.' },
+      ],
+    },
+    en: {
+      title: 'Why Your Small Business Needs a Website',
+      excerpt: 'Discover how a website can transform your small business into a successful brand.',
+      date: 'March 5, 2024',
+      readTime: 5,
+      category: 'Business',
+      content: [
+        { heading: 'Credibility and Trust', text: 'A website gives your business credibility and builds customer trust. 75% of consumers judge a company\'s credibility through its website.' },
+        { heading: 'Reaching New Customers', text: 'Your site works 24/7 and anyone in the world can access it. This means unlimited sales opportunities.' },
+        { heading: 'Lower Cost Than Traditional Marketing', text: 'A website is less expensive than traditional advertising and provides a much higher return on investment.' },
+      ],
+    },
+  },
+  {
+    slug: 'website-speed-optimization',
+    ar: {
+      title: 'تحسين سرعة موقعك: أفضل الممارسات',
+      excerpt: 'تعلّم كيف تجعل موقعك أسرع وتحسّن تجربة المستخدم مع أفضل ممارسات تحسين الأداء.',
+      date: '18 مارس 2024',
+      readTime: 9,
+      category: 'أداء',
+      content: [
+        { heading: 'لماذا السرعة مهمة', text: 'كل ثانية تأخير في تحميل الصفحة تقلل معدل التحويل بنسبة 7%. السرعة ليست رفاهية بل ضرورة تجارية.' },
+        { heading: 'تحسين الصور', text: 'الصور غالباً ما تكون أكبر عنصر في الصفحة. استخدم صيغاً حديثة مثل WebP وقم بضغط الصور مع الحفاظ على الجودة.' },
+        { heading: 'التخزين المؤقت وCDN', text: 'استخدم التخزين المؤقت وشبكة توصيل المحتوى CDN لتسريع تحميل موقعك لجميع الزوار حول العالم.' },
+      ],
+    },
+    en: {
+      title: 'Website Speed Optimization: Best Practices',
+      excerpt: 'Learn how to make your website faster and improve user experience with performance optimization best practices.',
+      date: 'March 18, 2024',
+      readTime: 9,
+      category: 'Performance',
+      content: [
+        { heading: 'Why Speed Matters', text: 'Every second of page load delay reduces conversion rates by 7%. Speed is not a luxury but a business necessity.' },
+        { heading: 'Image Optimization', text: 'Images are often the largest element on a page. Use modern formats like WebP and compress images while maintaining quality.' },
+        { heading: 'Caching and CDN', text: 'Use caching and a Content Delivery Network (CDN) to speed up your site loading for all visitors worldwide.' },
+      ],
+    },
+  },
+];

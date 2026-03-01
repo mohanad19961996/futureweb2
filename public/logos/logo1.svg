@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" fill="none">
+  <!-- Abstract hexagon + text logo -->
+  <g transform="translate(6, 6)">
+    <!-- Hexagon shape -->
+    <polygon points="14,0 26,0 32,12 26,24 14,24 8,12" fill="#6b7280" opacity="0.8"/>
+    <polygon points="14,3 26,3 30,12 26,21 14,21 10,12" fill="#9ca3af" opacity="0.5"/>
+    <!-- Inner triangle -->
+    <polygon points="17,8 23,8 20,16" fill="white" opacity="0.8"/>
+  </g>
+  <!-- Company name -->
+  <rect x="44" y="12" width="50" height="7" rx="2" fill="#4b5563"/>
+  <rect x="44" y="23" width="30" height="4" rx="1.5" fill="#9ca3af"/>
+</svg>

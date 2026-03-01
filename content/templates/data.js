@@ -1,0 +1,88 @@
+export const templateCategories = ['all', 'business', 'store', 'portfolio', 'blog', 'restaurant', 'services'];
+
+export const templates = [
+  {
+    id: 'business-starter',
+    category: 'business',
+    thumbnail: '/templates/business.svg',
+    ar: { name: 'بداية الأعمال', desc: 'قالب أنيق للشركات الناشئة والمشاريع الجديدة مع صفحات متعددة.' },
+    en: { name: 'Business Starter', desc: 'An elegant template for startups and new businesses with multiple pages.' },
+  },
+  {
+    id: 'modern-store',
+    category: 'store',
+    thumbnail: '/templates/store.svg',
+    ar: { name: 'المتجر العصري', desc: 'قالب متجر إلكتروني حديث مع عرض منتجات جذاب وسلة تسوق متكاملة.' },
+    en: { name: 'Modern Store', desc: 'A modern e-commerce template with attractive product display and integrated cart.' },
+  },
+  {
+    id: 'creative-portfolio',
+    category: 'portfolio',
+    thumbnail: '/templates/portfolio.svg',
+    ar: { name: 'المحفظة الإبداعية', desc: 'قالب معرض أعمال مثالي للمصممين والمبدعين مع معرض صور تفاعلي.' },
+    en: { name: 'Creative Portfolio', desc: 'A perfect portfolio template for designers and creatives with an interactive gallery.' },
+  },
+  {
+    id: 'tech-blog',
+    category: 'blog',
+    thumbnail: '/templates/blog.svg',
+    ar: { name: 'مدونة تقنية', desc: 'قالب مدونة نظيف وقابل للقراءة مع تصنيفات وبحث متقدم.' },
+    en: { name: 'Tech Blog', desc: 'A clean and readable blog template with categories and advanced search.' },
+  },
+  {
+    id: 'gourmet-restaurant',
+    category: 'restaurant',
+    thumbnail: '/templates/restaurant.svg',
+    ar: { name: 'المطعم الفاخر', desc: 'قالب مطعم فاخر مع قائمة طعام تفاعلية ونظام حجز مدمج.' },
+    en: { name: 'Gourmet Restaurant', desc: 'A premium restaurant template with interactive menu and built-in reservation system.' },
+  },
+  {
+    id: 'consulting-services',
+    category: 'services',
+    thumbnail: '/templates/services.svg',
+    ar: { name: 'خدمات استشارية', desc: 'قالب احترافي لشركات الخدمات والاستشارات مع نماذج حجز مواعيد.' },
+    en: { name: 'Consulting Services', desc: 'A professional template for service and consulting firms with appointment booking.' },
+  },
+  {
+    id: 'corporate-pro',
+    category: 'business',
+    thumbnail: '/templates/business.svg',
+    ar: { name: 'الشركة المتقدمة', desc: 'قالب شامل للشركات الكبيرة مع أقسام متعددة وتصميم مؤسسي راقٍ.' },
+    en: { name: 'Corporate Pro', desc: 'A comprehensive template for large companies with multiple sections and elegant corporate design.' },
+  },
+  {
+    id: 'fashion-boutique',
+    category: 'store',
+    thumbnail: '/templates/store.svg',
+    ar: { name: 'بوتيك الأزياء', desc: 'قالب متجر أزياء أنيق مع عرض منتجات كبير وفلاتر بحث متقدمة.' },
+    en: { name: 'Fashion Boutique', desc: 'An elegant fashion store template with large product display and advanced search filters.' },
+  },
+  {
+    id: 'minimal-portfolio',
+    category: 'portfolio',
+    thumbnail: '/templates/portfolio.svg',
+    ar: { name: 'المحفظة البسيطة', desc: 'قالب بسيط وعصري لعرض أعمالك بأناقة مع تركيز على المحتوى البصري.' },
+    en: { name: 'Minimal Portfolio', desc: 'A simple and modern template to showcase your work elegantly with focus on visual content.' },
+  },
+  {
+    id: 'cafe-corner',
+    category: 'restaurant',
+    thumbnail: '/templates/restaurant.svg',
+    ar: { name: 'ركن المقهى', desc: 'قالب دافئ وجذاب للمقاهي والكافيهات مع قائمة مشروبات تفاعلية.' },
+    en: { name: 'Café Corner', desc: 'A warm and attractive template for cafes with an interactive drinks menu.' },
+  },
+  {
+    id: 'agency-starter',
+    category: 'services',
+    thumbnail: '/templates/services.svg',
+    ar: { name: 'وكالة ناشئة', desc: 'قالب وكالة رقمية عصري مع عرض خدمات ومشاريع سابقة.' },
+    en: { name: 'Agency Starter', desc: 'A modern digital agency template with services and past projects showcase.' },
+  },
+  {
+    id: 'lifestyle-blog',
+    category: 'blog',
+    thumbnail: '/templates/blog.svg',
+    ar: { name: 'مدونة أسلوب حياة', desc: 'قالب مدونة أنيق مع تخطيط مجلة وصور كبيرة وطباعة جميلة.' },
+    en: { name: 'Lifestyle Blog', desc: 'An elegant blog template with magazine layout, large images, and beautiful typography.' },
+  },
+];

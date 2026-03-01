@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="av3bg" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="av3clip">
+      <circle cx="40" cy="40" r="38"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="40" cy="40" r="38" fill="url(#av3bg)"/>
+
+  <!-- Avatar silhouette -->
+  <g clip-path="url(#av3clip)">
+    <!-- Head -->
+    <circle cx="40" cy="30" r="13" fill="#d1fae5"/>
+    <!-- Shoulders / body -->
+    <ellipse cx="40" cy="72" rx="24" ry="18" fill="#d1fae5"/>
+  </g>
+
+  <!-- Subtle ring -->
+  <circle cx="40" cy="40" r="38" fill="none" stroke="white" stroke-width="1.5" opacity="0.3"/>
+</svg>

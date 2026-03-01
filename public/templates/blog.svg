@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Page background -->
+  <rect width="400" height="300" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect width="400" height="28" rx="6" fill="white"/>
+  <rect y="22" width="400" height="8" fill="white"/>
+  <line x1="0" y1="28" x2="400" y2="28" stroke="#e5e7eb" stroke-width="0.5"/>
+  <!-- Blog title/logo -->
+  <rect x="16" y="8" width="60" height="10" rx="2" fill="#1e293b"/>
+  <!-- Nav items -->
+  <rect x="250" y="10" width="26" height="6" rx="3" fill="#64748b"/>
+  <rect x="284" y="10" width="34" height="6" rx="3" fill="#64748b"/>
+  <rect x="326" y="10" width="28" height="6" rx="3" fill="#64748b"/>
+  <rect x="362" y="10" width="24" height="6" rx="3" fill="#64748b"/>
+
+  <!-- Featured post banner -->
+  <rect x="16" y="36" width="268" height="70" rx="6" fill="#f1f5f9"/>
+  <rect x="24" y="44" width="100" height="54" rx="4" fill="#cbd5e1"/>
+  <polygon points="50,80 74,58 98,80" fill="#94a3b8" opacity="0.5"/>
+  <circle cx="44" cy="58" r="6" fill="#94a3b8" opacity="0.6"/>
+  <rect x="132" y="48" width="28" height="8" rx="4" fill="#6366f1" opacity="0.8"/>
+  <rect x="132" y="62" width="140" height="7" rx="3" fill="#1e293b"/>
+  <rect x="132" y="74" width="130" height="5" rx="2.5" fill="#64748b"/>
+  <rect x="132" y="84" width="110" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="132" y="96" width="50" height="4" rx="2" fill="#a5b4fc"/>
+
+  <!-- Main content area - Article list -->
+  <!-- Article 1 -->
+  <rect x="16" y="114" width="268" height="48" rx="4" fill="white"/>
+  <line x1="16" y1="162" x2="284" y2="162" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="16" y="118" width="56" height="40" rx="3" fill="#e0e7ff"/>
+  <rect x="24" y="126" width="40" height="24" rx="2" fill="#c7d2fe"/>
+  <rect x="80" y="120" width="24" height="6" rx="3" fill="#818cf8" opacity="0.6"/>
+  <rect x="80" y="130" width="140" height="6" rx="2" fill="#1e293b"/>
+  <rect x="80" y="140" width="180" height="4" rx="2" fill="#94a3b8"/>
+  <rect x="80" y="148" width="160" height="4" rx="2" fill="#cbd5e1"/>
+
+  <!-- Article 2 -->
+  <rect x="16" y="168" width="268" height="48" rx="4" fill="white"/>
+  <line x1="16" y1="216" x2="284" y2="216" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="16" y="172" width="56" height="40" rx="3" fill="#fce7f3"/>
+  <rect x="24" y="180" width="40" height="24" rx="2" fill="#fbcfe8"/>
+  <rect x="80" y="174" width="28" height="6" rx="3" fill="#ec4899" opacity="0.6"/>
+  <rect x="80" y="184" width="160" height="6" rx="2" fill="#1e293b"/>
+  <rect x="80" y="194" width="190" height="4" rx="2" fill="#94a3b8"/>
+  <rect x="80" y="202" width="150" height="4" rx="2" fill="#cbd5e1"/>
+
+  <!-- Article 3 -->
+  <rect x="16" y="222" width="268" height="48" rx="4" fill="white"/>
+  <rect x="16" y="226" width="56" height="40" rx="3" fill="#ecfdf5"/>
+  <rect x="24" y="234" width="40" height="24" rx="2" fill="#a7f3d0"/>
+  <rect x="80" y="228" width="32" height="6" rx="3" fill="#10b981" opacity="0.6"/>
+  <rect x="80" y="238" width="150" height="6" rx="2" fill="#1e293b"/>
+  <rect x="80" y="248" width="180" height="4" rx="2" fill="#94a3b8"/>
+  <rect x="80" y="256" width="140" height="4" rx="2" fill="#cbd5e1"/>
+
+  <!-- Sidebar -->
+  <line x1="296" y1="36" x2="296" y2="275" stroke="#e5e7eb" stroke-width="0.5"/>
+
+  <!-- Sidebar: About -->
+  <rect x="306" y="36" width="80" height="6" rx="3" fill="#1e293b"/>
+  <circle cx="346" cy="60" r="14" fill="#f1f5f9"/>
+  <circle cx="346" cy="56" r="5" fill="#94a3b8"/>
+  <ellipse cx="346" cy="68" rx="8" ry="5" fill="#94a3b8"/>
+  <rect x="316" y="80" width="60" height="4" rx="2" fill="#64748b"/>
+  <rect x="320" y="88" width="52" height="4" rx="2" fill="#94a3b8"/>
+
+  <!-- Sidebar: Categories -->
+  <rect x="306" y="104" width="60" height="6" rx="3" fill="#1e293b"/>
+  <rect x="306" y="116" width="50" height="5" rx="2.5" fill="#e5e7eb"/>
+  <rect x="306" y="126" width="65" height="5" rx="2.5" fill="#e5e7eb"/>
+  <rect x="306" y="136" width="40" height="5" rx="2.5" fill="#e5e7eb"/>
+  <rect x="306" y="146" width="55" height="5" rx="2.5" fill="#e5e7eb"/>
+  <rect x="306" y="156" width="45" height="5" rx="2.5" fill="#e5e7eb"/>
+
+  <!-- Sidebar: Tags -->
+  <rect x="306" y="172" width="40" height="6" rx="3" fill="#1e293b"/>
+  <rect x="306" y="184" width="28" height="10" rx="5" fill="#e0e7ff"/>
+  <rect x="338" y="184" width="35" height="10" rx="5" fill="#fce7f3"/>
+  <rect x="306" y="198" width="32" height="10" rx="5" fill="#ecfdf5"/>
+  <rect x="342" y="198" width="24" height="10" rx="5" fill="#fef3c7"/>
+  <rect x="306" y="212" width="38" height="10" rx="5" fill="#f5f3ff"/>
+  <rect x="348" y="212" width="26" height="10" rx="5" fill="#fff1f2"/>
+
+  <!-- Sidebar: Newsletter -->
+  <rect x="306" y="234" width="78" height="38" rx="4" fill="#f8fafc" stroke="#e5e7eb" stroke-width="0.5"/>
+  <rect x="312" y="240" width="55" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="312" y="250" width="66" height="10" rx="3" fill="white" stroke="#d1d5db" stroke-width="0.5"/>
+  <rect x="312" y="264" width="66" height="6" rx="3" fill="#6366f1"/>
+
+  <!-- Footer -->
+  <rect y="278" width="400" height="22" fill="#f8fafc"/>
+  <rect x="150" y="286" width="100" height="4" rx="2" fill="#94a3b8"/>
+</svg>
